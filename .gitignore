@@ -1,0 +1,12 @@
+cadastro_clientes_flet/.venv
+.venv/
+
+_pycache_/
+*.pyc
+
+.DS_Store
+Thumbs.db
+
+data/*.xlsx
+
+.vscode/
